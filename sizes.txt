@@ -1,0 +1,10 @@
+   text	   data	    bss	    dec	    hex	filename
+   5432	    656	     48	   6136	   17f8	fw_host_O0
+   5162	    656	     48	   5866	   16ea	fw_host_O2
+   4214	    656	     48	   4918	   1336	fw_host_Os
+   4047	    364	     12	   4423	   1147	fw_user_O0
+   3523	    364	     12	   3899	    f3b	fw_user_O2
+   3867	    368	     12	   4247	   1097	fw_user_Os
+   3768	     12	    264	   4044	    fcc	fw_bare_O0.elf
+   3172	     12	    264	   3448	    d78	fw_bare_O2.elf
+   2792	     12	    264	   3068	    bfc	fw_bare_Os.elf
